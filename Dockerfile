@@ -1,6 +1,6 @@
 # Pearl lpminer image (HeroMiners-ready) — lpminer baked, ENV-driven.
-# Base = same CUDA runtime Salad pakai sekarang. lpminer 0.1.9 (GPU-proven HeroMiners).
-FROM nvidia/cuda:12.4.1-runtime-ubuntu22.04
+# CUDA 12.8 (sm_120 Blackwell / RTX 5080 support — 12.4 crash "illegal memory access" di lpminer pearl kernel).
+FROM nvidia/cuda:12.8.1-runtime-ubuntu22.04
 
 LABEL org.opencontainers.image.description="Pearl lpminer baked (HeroMiners-ready, ENV: WALLET/POOL/DIFF/WORKER)"
 LABEL org.opencontainers.image.source="https://github.com/kryptex-miners-org/kryptex-miners"
